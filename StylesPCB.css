@@ -1,0 +1,65 @@
+/* Estilos para el elemento principal de navegación */
+nav {
+    background-color: #004d40; /* Un verde oscuro, color común en la industria */
+    padding: 10px 0; /* Espacio superior e inferior */
+    margin-bottom: 20px; /* Espacio debajo del menú */
+}
+
+/* Estilos para la lista desordenada dentro de la navegación */
+nav ul {
+    list-style: none; /* Elimina las viñetas por defecto */
+    margin: 0;
+    padding: 0;
+    text-align: center; /* Centra los enlaces */
+}
+
+/* Estilos para cada elemento de la lista (cada botón del menú) */
+nav ul li {
+    display: inline-block; /* Coloca los elementos uno al lado del otro */
+    margin: 0 15px; /* Espacio entre los botones */
+}
+
+/* Estilos para los enlaces (el texto) */
+nav ul li a {
+    text-decoration: none; /* Elimina el subrayado por defecto */
+    color: white; /* Color del texto */
+    font-weight: bold;
+    padding: 8px 12px;
+    display: block;
+    transition: background-color 0.3s; /* Transición suave al pasar el ratón */
+    border-radius: 4px; /* Bordes ligeramente redondeados */
+}
+
+/* Estilos al pasar el ratón sobre los enlaces (efecto hover) */
+nav ul li a:hover {
+    background-color: #00796b; /* Un verde más claro al pasar el ratón */
+    color: #ffffff;
+}
+/* Estilos para todas las imágenes del sitio */
+img {
+    max-width: 100%; /* Asegura que la imagen nunca sea más ancha que su contenedor (importante para móviles) */
+    height: auto; /* Mantiene la proporción de la imagen al reducir el ancho */
+    display: block; /* La trata como un bloque, ayudando a centrarla */
+    margin: 20px auto; /* Añade espacio arriba/abajo y la centra horizontalmente */
+    border: 1px solid #ccc; /* Borde sutil para separarla del fondo */
+    border-radius: 5px; /* Bordes ligeramente redondeados */
+}
+/* Nuevo CSS: Aplicamos el ancho al contenedor DIV (.imagen-pequena) */
+.imagen-pequena {
+    /* Establecemos el ancho del contenedor */
+    width: 40% !important; 
+    
+    /* Centramos el contenedor div, no la imagen */
+    margin: 20px auto !important; 
+    
+    /* Opcional: Centrar cualquier texto dentro del div (si lo hubiera) */
+    text-align: center; 
+}
+
+/* La regla 'img' general se encarga de que la imagen ocupe el 100% de SU CONTENEDOR (el div) */
+img {
+    max-width: 100%; 
+    height: auto; 
+    display: block; 
+    /* ... el resto de tus estilos generales de imagen ... */
+}

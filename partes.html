@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Las Partes Fundamentales de un PCB</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="que-es-pcb.html">¿Qué es un PCB?</a></li>
+            <li><a href="partes.html">Componentes Clave</a></li>
+            <li><a href="tipos.html">Tipos de PCB</a></li>
+            <li><a href="glosario.html">Glosario</a></li>
+        </ul>
+    </nav>
+    
+    <main>
+        <h1>Componentes Clave y Estructura de un PCB</h1>
+        
+        <p>Una Placa de Circuito Impreso (PCB) no es una simple pieza de plástico, sino una estructura multicapa compleja. Comprender cada parte es esencial para entender cómo funcionan los dispositivos electrónicos.</p>
+        
+        <h2>1. El Sustrato (Núcleo)</h2>
+        <p>El sustrato es la base del PCB. En la mayoría de los casos, este material aislante y rígido es el FR4 (un compuesto de fibra de vidrio y resina epoxi). Proporciona el soporte mecánico para todos los componentes y es un aislante eléctrico crucial que previene cortocircuitos.</p>
+        
+        <img src="Imagenes/8-Layer-Stackup.jpg" alt="Diagrama de corte transversal de un PCB multicapa mostrando las diferentes capas como sustrato, cobre y vias.">
+        
+        <h2>2. Pistas de Cobre (Traces)</h2>
+        <p>Las pistas de cobre son la esencia del circuito. Son delgadas láminas de cobre adheridas al sustrato y grabadas con ácido para formar los caminos (rutas) que transportan la electricidad y las señales entre los componentes. Sin ellas, el circuito no podría funcionar.</p>
+
+        <h2>3. La Máscara de Soldadura (Solder Mask)</h2>
+        <p>Esta es la capa de color que típicamente le da el tono verde al PCB (aunque puede ser azul, rojo o negro). Su función principal es proteger**as pistas de cobre de la oxidación y evitar que se formen puentes de soldadura (cortocircuitos) accidentales entre las pistas durante el ensamblaje.</p>
+
+        <h2>4. La Serigrafía (Silkscreen)</h2>
+        <p>La capa de serigrafía es la tinta blanca impresa sobre la máscara de soldadura. Esta capa es informativa; su objetivo es ayudar a los ingenieros y técnicos a identificar componentes, pines, polaridades, y valores (como "R1", "C22", etc.) durante el montaje y la reparación.</p>
+        
+        <h2>5. Vías y Pads</h2>
+        <ul>
+            <li>
+                Pads (Almohadillas): Son las áreas de cobre expuesto (no cubiertas por la máscara de soldadura) donde se soldarán los pines de los componentes (ya sea de orificio pasante o de montaje superficial).
+            </li>
+            <li>
+                Vías: Son pequeños agujeros chapados que permiten que una pista de cobre se conecte desde una capa del PCB a otra (por ejemplo, de la capa superior a la inferior en un PCB de doble cara).
+            </li>
+        </ul>
+
+<div class="imagen-pequena">
+    <img src="Imagenes/img1-1024x525.jpg" alt="Partes de un pcb">
+</div>
+
+    </main>
+    
+</body>
+</html>
